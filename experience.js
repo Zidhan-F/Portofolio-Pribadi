@@ -86,8 +86,8 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('project-count').textContent = `${count} proyek`;
     }));
     // A deep link to the featured project should work even after filtering it out.
-    document.querySelectorAll('a[href="#project-buatdokumen"]').forEach(link => link.addEventListener('click', () => {
-        if (document.getElementById('project-buatdokumen').hidden) filterButtons[0].click();
+    document.querySelectorAll('a[href="#project-moeslim"]').forEach(link => link.addEventListener('click', () => {
+        if (document.getElementById('project-moeslim').hidden) filterButtons[0].click();
     }));
 
     const progress = document.querySelector('.reading-progress');
