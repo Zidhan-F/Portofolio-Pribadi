@@ -23,3 +23,5 @@ projects_payroll_fitur_utama*
 *.png
 !profile-photo.png
 !profile-thumb.webp
+!profile-portrait-*.webp
+!apple-touch-icon.png
