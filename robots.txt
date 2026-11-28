@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zidhan-f.github.io/Portofolio-Pribadi/sitemap.xml
+Sitemap: https://zidhan.id/sitemap.xml

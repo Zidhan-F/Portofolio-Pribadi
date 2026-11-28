@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://zidhan-f.github.io/Portofolio-Pribadi/</loc>
+    <loc>https://zidhan.id/</loc>
     <lastmod>2026-11-28</lastmod>
     <image:image>
-      <image:loc>https://zidhan-f.github.io/Portofolio-Pribadi/profile-photo.jpeg</image:loc>
+      <image:loc>https://zidhan.id/profile-photo.jpeg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://zidhan-f.github.io/Portofolio-Pribadi/profile-portrait-800.jpg</image:loc>
+      <image:loc>https://zidhan.id/profile-portrait-800.jpg</image:loc>
     </image:image>
   </url>
 </urlset>
