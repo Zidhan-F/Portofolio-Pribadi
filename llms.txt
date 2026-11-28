@@ -1,0 +1,40 @@
+# Muhammad Zidhan Fadillah
+
+> Junior Web Developer dan mahasiswa S1 Teknik Informatika di Universitas Dian Nusantara (UNDIRA), Jakarta, Indonesia. Membangun aplikasi web fullstack dengan MERN Stack, Laravel, dan CodeIgniter 4, serta aplikasi mobile dengan Flutter. Terbuka untuk peluang kerja.
+
+## Profil
+
+- Nama: Muhammad Zidhan Fadillah (juga dikenal sebagai Zidhan Fadillah)
+- Peran: Junior Web Developer (fullstack web & mobile)
+- Lokasi: Jakarta Barat, DKI Jakarta, Indonesia
+- Pendidikan: S1 Teknik Informatika, Universitas Dian Nusantara (Agustus 2023 - sekarang); SMKN 60 Jakarta
+- Bahasa: Indonesia, Inggris
+
+## Keahlian
+
+- Frontend: React.js, Flutter, HTML5, CSS3, JavaScript
+- Backend: Node.js, Express.js, Laravel, CodeIgniter 4, PHP
+- Database: MySQL, PostgreSQL, MongoDB
+- Lainnya: Git, REST API
+- Sedang dipelajari: machine learning, AI engineering
+
+## Pengalaman
+
+- Junior Web Developer (internship), PT Dinamika Agung, Jakarta, April - Juli 2026: membangun sistem payroll (gaji, BPJS, PPH21) untuk klien B2B dengan CodeIgniter 4 dan MySQL.
+- Housekeeping Attendant, Favehotel LTC Glodok, Jakarta, Maret 2023 - April 2026.
+- Room Attendant (part-time), Jayakarta Hotels & Resorts, Jakarta, Januari - Maret 2023.
+
+## Proyek
+
+- [Moeslim PM](https://github.com/Zidhan-F/moeslim-personal-mosque): aplikasi ibadah harian (Moeslim Personal, gratis dan offline-first) dan manajemen masjid (Moeslim Mosque, cloud multi-tenant). Flutter, Dart, Laravel 13, PostgreSQL, Android TV.
+- Sistem Payroll: penggajian enterprise untuk klien B2B. CodeIgniter 4, PHP, MySQL.
+- MERN Stack Applications: aplikasi web fullstack dengan MongoDB, Express.js, React.js, Node.js.
+- Facility Management System (FMS): pengelolaan fasilitas untuk supervisor dan petugas kebersihan di berbagai cabang. Next.js, React Native, Express, PostgreSQL.
+
+## Tautan
+
+- [Portfolio](https://zidhan-f.github.io/Portofolio-Pribadi/)
+- [GitHub](https://github.com/Zidhan-F)
+- [LinkedIn](https://www.linkedin.com/in/muhammadzidhanfadillah/)
+- [CV (PDF)](https://zidhan-f.github.io/Portofolio-Pribadi/Resume%20Zidhan.pdf)
+- Email: muzidhan@gmail.com

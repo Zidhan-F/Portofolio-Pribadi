@@ -278,3 +278,26 @@ html:not(.js) .scene-controls, html:not(.js) .motion-toggle, html:not(.js) .proj
 @keyframes node-lift { to { translate: 0 -9px 12px; rotate: y 11deg; } }
 @keyframes model-turn { to { transform: translateY(20px) rotateX(59deg) rotateZ(-12deg); } }
 @keyframes lift-roof { to { transform: translateZ(76px); } }
+
+/* ===========================
+   Profil: foto + fakta ringkas
+   =========================== */
+.profile-section { padding-top: 96px; padding-bottom: 96px; }
+.profile-grid { display: grid; grid-template-columns: minmax(240px, 360px) 1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.profile-figure { margin: 0; position: relative; }
+.profile-figure img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-lg); border: 1px solid var(--border-color); background: var(--bg-secondary); box-shadow: 1px 1px 0 var(--border-color), 2px 2px 0 var(--border-color), 18px 28px 50px #0000001a; }
+.profile-figure figcaption { position: absolute; left: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; font: 11px var(--font-mono); letter-spacing: .04em; color: var(--text-primary); background: var(--scene-paper); border: 1px solid var(--border-color); border-radius: 999px; }
+.profile-lead { font-size: clamp(15px, 1.4vw, 18px); line-height: 1.75; color: var(--text-secondary); max-width: 62ch; margin: 18px 0 28px; }
+.profile-lead strong { color: var(--text-primary); font-weight: 600; }
+.profile-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; margin: 0 0 32px; background: var(--border-color); border: 1px solid var(--border-color); border-radius: var(--radius); overflow: hidden; }
+.profile-facts > div { background: var(--bg-primary); padding: 16px 18px; }
+.profile-facts dt { font: 10px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+.profile-facts dd { margin: 0; font-size: 14px; font-weight: 500; line-height: 1.5; color: var(--text-primary); }
+@media (max-width: 860px) {
+    .profile-grid { grid-template-columns: 1fr; }
+    .profile-figure { max-width: 340px; }
+}
+@media (max-width: 520px) {
+    .profile-facts { grid-template-columns: 1fr; }
+    .profile-section { padding-top: 64px; padding-bottom: 64px; }
+}
